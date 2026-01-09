@@ -1,0 +1,89 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "category": "Snacks",
+    "brand": "FoodCo",
+    "quantity": 45,
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "category": "Main Course",
+    "brand": "TastyBites",
+    "quantity": 30,
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Fried Rice",
+    "description": "Indo-Chinese specialty",
+    "category": "Main Course",
+    "brand": "WokFresh",
+    "quantity": 25,
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Samosas",
+    "description": "Crispy fried pastries with potato filling",
+    "category": "Snacks",
+    "brand": "CrispyDelights",
+    "quantity": 60,
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Biryani",
+    "description": "Traditional rice dish with meat or vegetables",
+    "category": "Main Course",
+    "brand": "RoyalCuisine",
+    "quantity": 0,
+    "Stock": false
+  },
+  {
+    "productId": 7,
+    "productName": "Paneer Butter Masala",
+    "description": "Creamy gravy with cottage cheese cubes",
+    "category": "Curry",
+    "brand": "SpiceKing",
+    "quantity": 35,
+    "Stock": true
+  },
+  {
+    "productId": 8,
+    "productName": "Dosa",
+    "description": "South Indian fermented rice cake",
+    "category": "Breakfast",
+    "brand": "SouthIndian",
+    "quantity": 50,
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Tandoori Chicken",
+    "description": "Marinated and grilled chicken pieces",
+    "category": "Main Course",
+    "brand": "GrilledPerfect",
+    "quantity": 0,
+    "Stock": false
+  },
+  {
+    "productId": 10,
+    "productName": "Garlic Bread",
+    "description": "Buttered bread with garlic and herbs",
+    "category": "Breads",
+    "brand": "BakeryFresh",
+    "quantity": 40,
+    "Stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Momos",
+    "description": "Steamed dumplings with filling",
+    "Stock": true
+  }
+]
